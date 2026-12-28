@@ -2,8 +2,8 @@ overrides:
   esbuild: ^0.28.2
 
 patchedDependencies:
-  '@dcloudio/uni-mp-vite@3.0.0-alpha-5030820261124002': patches/@dcloudio__uni-mp-vite@3.0.0-alpha-5030820261124002.patch
-  '@wot-ui/ui@2.4.0': patches/@wot-ui__ui@2.4.0.patch
+  '@dcloudio/uni-mp-vite@3.0.0-alpha-5040120261223001': patches/@dcloudio__uni-mp-vite@3.0.0-alpha-5040120261223001.patch
+  '@wot-ui/ui@2.6.0': patches/@wot-ui__ui@2.6.0.patch
 
 allowBuilds:
   '@parcel/watcher': true
